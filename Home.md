@@ -1,3 +1,3 @@
 Welcome to the HMS_SDK wiki!
 
-Doc See https://github.com/hydneil/HMS_SDK
+Doc See https://hydneil.github.io/HMS_SDK/
